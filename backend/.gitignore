@@ -1,0 +1,12 @@
+# Файл с реальным API-ключом не должен попадать в систему контроля версий
+.env
+
+# Служебные файлы Python
+__pycache__/
+*.pyc
+
+# Данные пользователя, накопленные в процессе работы приложения
+data/uploads/*
+data/knowledge_base/*.json
+!data/uploads/.gitkeep
+!data/knowledge_base/.gitkeep

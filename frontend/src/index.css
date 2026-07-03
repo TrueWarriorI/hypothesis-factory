@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #eef4ff;
+  background-image:
+    radial-gradient(circle at 8% 15%, rgba(147, 197, 253, 0.35) 0%, transparent 40%),
+    radial-gradient(circle at 92% 25%, rgba(191, 219, 254, 0.3) 0%, transparent 35%),
+    radial-gradient(circle at 15% 85%, rgba(219, 234, 254, 0.4) 0%, transparent 40%),
+    radial-gradient(circle at 90% 90%, rgba(147, 197, 253, 0.25) 0%, transparent 35%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+/* декоративные кольца, имитирующие пузыри на референсном макете,
+   применяются как фоновые псевдоэлементы без нагрузки на DOM */
+.decorative-ring {
+  position: fixed;
+  border-radius: 50%;
+  border: 1px solid rgba(147, 197, 253, 0.25);
+  pointer-events: none;
+  z-index: 0;
+}
